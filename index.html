@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amor Eterno - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Partículas de corações flutuantes -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Container principal -->
+    <div class="main-container">
+        <!-- Lado esquerdo - Decorativo -->
+        <div class="left-side">
+            <div class="wedding-illustration">
+                <div class="rings">
+                    <div class="ring ring-left"></div>
+                    <div class="ring ring-right"></div>
+                </div>
+                <h1 class="couple-names">Maria & João</h1>
+                <p class="wedding-date">15 de Março de 2026</p>
+                <div class="quote">
+                    <span class="quote-icon">"</span>
+                    <p>O amor é a poesia dos sentidos</p>
+                    <span class="quote-author">- Honoré de Balzac</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lado direito - Formulário -->
+        <div class="right-side">
+            <div class="login-container">
+                <div class="login-header">
+                    <div class="heart-icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+                    <h2>Bem-vindo(a)!</h2>
+                    <p>Entre para confirmar sua presença em nosso grande dia</p>
+                </div>
+
+                <form id="loginForm" class="login-form">
+                    <div class="input-group" id="emailGroup">
+                        <label for="email">
+                            <span class="label-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                            E-mail
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="seu.email@exemplo.com"
+                            autocomplete="email"
+                            required
+                        >
+                        <span class="input-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                        <span class="error-message" id="emailError"></span>
+                        <span class="success-icon"><i class="fa-solid fa-check" aria-hidden="true"></i></span>
+                    </div>
+
+                    <div class="input-group" id="passwordGroup">
+                        <label for="password">
+                            <span class="label-icon"><i class="fa-solid fa-lock" aria-hidden="true"></i></span>
+                            Senha
+                        </label>
+                        <div class="password-wrapper">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                placeholder="Digite sua senha"
+                                autocomplete="current-password"
+                                required
+                            >
+                            <button type="button" class="toggle-password" id="togglePassword" aria-label="Mostrar senha">
+                                <span class="eye-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></span>
+                            </button>
+                        </div>
+                        <span class="error-message" id="passwordError"></span>
+                        <span class="success-icon"><i class="fa-solid fa-check" aria-hidden="true"></i></span>
+                    </div>
+
+                    <div class="password-strength" id="passwordStrength">
+                        <div class="strength-bar">
+                            <div class="strength-fill" id="strengthFill"></div>
+                        </div>
+                        <span class="strength-text" id="strengthText">Força da senha</span>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" id="rememberMe">
+                            <span class="checkmark"></span>
+                            Lembrar de mim
+                        </label>
+                        <a href="#" class="forgot-password" id="forgotPassword">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn" id="loginBtn">
+                        <span class="btn-text">Entrar com Amor</span>
+                        <i class="fa-solid fa-heart btn-icon" aria-hidden="true"></i>
+                        <div class="btn-loader" id="btnLoader"></div>
+                    </button>
+                </form>
+
+                <div class="divider">
+                    <span>ou</span>
+                </div>
+
+                <div class="social-login">
+                    <button type="button" class="social-btn guest-btn" id="guestBtn">
+                        <i class="fa-solid fa-user" aria-hidden="true"></i>
+                        Entrar como Convidado
+                    </button>
+                </div>
+
+                <div class="register-link">
+                    <p>Primeira vez aqui? <a href="#" id="registerLink">Cadastre-se</a></p>
+                </div>
+
+                <!-- Dicas de segurança -->
+                <div class="security-tips" id="securityTips">
+                    <div class="tip-header">
+                        <i class="fa-solid fa-shield" aria-hidden="true"></i>
+                        <strong>Dicas de Segurança</strong>
+                    </div>
+                    <ul>
+                        <li>Use uma senha com letras, números e símbolos</li>
+                        <li>Não compartilhe sua senha</li>
+                        <li>Seus dados estão protegidos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Sucesso -->
+    <div class="modal" id="successModal">
+            <div class="modal-content success-modal">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+            <div class="confetti-container" id="confettiContainer"></div>
+            <h3>Login Realizado!</h3>
+            <p>Bem-vindo(a) ao nosso casamento!</p>
+            <p class="user-greeting" id="userGreeting"></p>
+            <div class="wedding-countdown">
+                <p>Faltam apenas:</p>
+                <div class="countdown-timer" id="countdownTimer">
+                    <div class="time-unit">
+                        <span id="days">--</span>
+                        <small>Dias</small>
+                    </div>
+                    <div class="time-unit">
+                        <span id="hours">--</span>
+                        <small>Horas</small>
+                    </div>
+                    <div class="time-unit">
+                        <span id="minutes">--</span>
+                        <small>Min</small>
+                    </div>
+                </div>
+            </div>
+            <button class="modal-btn" id="closeSuccessModal">Continuar Navegando <i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+        </div>
+    </div>
+
+    <!-- Modal de Erro -->
+    <div class="modal" id="errorModal">
+            <div class="modal-content error-modal">
+            <div class="modal-icon"><i class="fa-solid fa-face-frown" aria-hidden="true"></i></div>
+            <h3>Ops! Algo deu errado</h3>
+            <p id="errorModalMessage">Verifique seus dados e tente novamente.</p>
+            <button class="modal-btn" id="closeErrorModal">Tentar Novamente</button>
+        </div>
+    </div>
+
+    <!-- Modal de Cadastro -->
+    <div class="modal" id="registerModal">
+            <div class="modal-content register-modal">
+            <button class="modal-close" id="closeRegisterModal">×</button>
+            <div class="modal-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <h3>Criar Conta</h3>
+            <p>Junte-se a nós neste momento especial!</p>
+            
+            <form id="registerForm" class="register-form">
+                <div class="input-group">
+                    <label for="registerName">Nome Completo</label>
+                    <input type="text" id="registerName" placeholder="Seu nome" required>
+                </div>
+                <div class="input-group">
+                    <label for="registerEmail">E-mail</label>
+                    <input type="email" id="registerEmail" placeholder="seu.email@exemplo.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="registerPassword">Senha</label>
+                    <input type="password" id="registerPassword" placeholder="Crie uma senha" required>
+                </div>
+                <div class="input-group">
+                    <label for="confirmPassword">Confirmar Senha</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirme sua senha" required>
+                </div>
+                <button type="submit" class="login-btn register-btn">
+                    <span class="btn-text">Cadastrar</span>
+                    <i class="fa-solid fa-heart btn-icon" aria-hidden="true"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Esqueceu Senha -->
+    <div class="modal" id="forgotModal">
+            <div class="modal-content forgot-modal">
+            <button class="modal-close" id="closeForgotModal">×</button>
+            <div class="modal-icon"><i class="fa-solid fa-key" aria-hidden="true"></i></div>
+            <h3>Recuperar Senha</h3>
+            <p>Digite seu e-mail para receber instruções</p>
+            
+            <form id="forgotForm">
+                <div class="input-group">
+                    <input type="email" id="forgotEmail" placeholder="seu.email@exemplo.com" required>
+                </div>
+                <button type="submit" class="login-btn">
+                    <span class="btn-text">Enviar</span>
+                    <i class="fa-solid fa-envelope btn-icon" aria-hidden="true"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
