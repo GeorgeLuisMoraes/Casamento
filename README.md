@@ -1,42 +1,42 @@
-# <i class="fa-solid fa-heart" aria-hidden="true"></i> Sistema de Login - Casamento Maria & João
+# 💒 Sistema de Login - Casamento Maria & João
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## <i class="fa-solid fa-clipboard" aria-hidden="true"></i> Descrição do Projeto
+## 📋 Descrição do Projeto
 
 Sistema de login funcional desenvolvido para um site de casamento, aplicando conceitos de **Interação Humano-Computador (IHC)** com foco em usabilidade e experiência do usuário.
 
 O projeto simula um sistema completo de autenticação para convidados de um casamento, permitindo login, cadastro e recuperação de senha, tudo funcionando de forma local e offline.
 
-### <i class="fa-solid fa-star" aria-hidden="true"></i> Funcionalidades
+### ✨ Funcionalidades
 
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Login com validação** de e-mail e senha
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Cadastro de novos usuários**
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Recuperação de senha** (simulada)
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Login como convidado**
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Indicador de força de senha**
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Opção "Lembrar de mim"** com localStorage
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Feedback visual** em tempo real
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Animações e efeitos** temáticos
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Countdown** para o casamento
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **100% responsivo**
- - <i class="fa-solid fa-check" aria-hidden="true"></i> **Funciona offline**
+- ✅ **Login com validação** de e-mail e senha
+- ✅ **Cadastro de novos usuários**
+- ✅ **Recuperação de senha** (simulada)
+- ✅ **Login como convidado**
+- ✅ **Indicador de força de senha**
+- ✅ **Opção "Lembrar de mim"** com localStorage
+- ✅ **Feedback visual** em tempo real
+- ✅ **Animações e efeitos** temáticos
+- ✅ **Countdown** para o casamento
+- ✅ **100% responsivo**
+- ✅ **Funciona offline**
 
 ---
 
-## <i class="fa-solid fa-bullseye" aria-hidden="true"></i> Análise das Metas de Usabilidade
+## 🎯 Análise das Metas de Usabilidade
 
-### 1. <i class="fa-solid fa-brain" aria-hidden="true"></i> Fácil de Lembrar Como Usar
+### 1. 🧠 Fácil de Lembrar Como Usar
 
 - **Layout intuitivo** seguindo padrões de formulários de login amplamente conhecidos
-- **Ícones descritivos** acompanham cada campo (<i class="fa-solid fa-envelope" aria-hidden="true"></i> para e-mail, <i class="fa-solid fa-lock" aria-hidden="true"></i> para senha)
+- **Ícones descritivos** acompanham cada campo (📧 para e-mail, 🔐 para senha)
 - **Labels claros** identificando cada campo de entrada
 - **Botões com texto explicativo** ("Entrar com Amor", "Cadastrar")
 - **Fluxo linear** e previsível: preencher campos → clicar no botão
 
-### 2. <i class="fa-solid fa-book" aria-hidden="true"></i> Fácil de Entender
+### 2. 📖 Fácil de Entender
 
 - **Linguagem simples e amigável** em português brasileiro
 - **Feedback instantâneo** ao digitar (validação em tempo real)
@@ -45,7 +45,7 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 - **Dicas de segurança** visíveis durante o preenchimento
 - **Estados visuais distintos**: normal, foco, erro, sucesso
 
-### 3. <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Útil
+### 3. 💡 Útil
 
 - **Resolve a necessidade real** de autenticação para acessar informações do casamento
 - **Múltiplas opções de acesso**: login tradicional, cadastro ou acesso como convidado
@@ -53,7 +53,7 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 - **"Lembrar de mim"** evita redigitar o e-mail em acessos futuros
 - **Countdown do casamento** fornece informação relevante após login
 
-### 4. <i class="fa-solid fa-shield" aria-hidden="true"></i> Seguro (Percepção do Usuário)
+### 4. 🛡️ Seguro (Percepção do Usuário)
 
 - **Indicador de força de senha** incentiva senhas mais seguras
 - **Campo de senha oculto** por padrão com opção de visualizar
@@ -63,7 +63,7 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 - **Confirmação de senha** no cadastro evita erros
 - **Caixa de dicas** com boas práticas de segurança
 
-### 5. <i class="fa-solid fa-bolt" aria-hidden="true"></i> Eficiente
+### 5. ⚡ Eficiente
 
 - **Validação em tempo real** evita submissões desnecessárias
 - **Feedback visual imediato** (ícone ✓ quando campo está correto)
@@ -75,16 +75,16 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 
 ---
 
-## <i class="fa-solid fa-star" aria-hidden="true"></i> Análise das Metas de Experiência
+## 🌟 Análise das Metas de Experiência
 
-### 1. <i class="fa-solid fa-smile" aria-hidden="true"></i> Agradável
+### 1. 😊 Agradável
 
 - **Paleta de cores harmoniosa** em tons românticos (dourado, rosa, bege)
 - **Fonte elegante "Great Vibes"** para elementos decorativos
 - **Transições suaves** em todas as interações
 - **Ausência de erros bruscos** - feedback sempre positivo e construtivo
 
-### 2. <i class="fa-solid fa-palette" aria-hidden="true"></i> Esteticamente Apreciável
+### 2. 🎨 Esteticamente Apreciável
 
 - **Design visual refinado** com tema de casamento
 - **Anéis de casamento animados** como elemento decorativo
@@ -94,16 +94,16 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 - **Sombras suaves** dando profundidade aos elementos
 - **Tipografia bem escolhida** combinando elegância e legibilidade
 
-### 3. <i class="fa-solid fa-heart" aria-hidden="true"></i> Emocionalmente Adequado
+### 3. 💕 Emocionalmente Adequado
 
 - **Tema completamente alinhado** com o contexto de casamento
 - **Mensagens carinhosas** ("Entrar com Amor", "Bem-vindo ao nosso grande dia")
 - **Citação romântica** na lateral esquerda
-- **Emojis temáticos** (<i class="fa-solid fa-heart" aria-hidden="true"></i> <i class="fa-solid fa-heart" aria-hidden="true"></i> <i class="fa-solid fa-gem" aria-hidden="true"></i> <i class="fa-solid fa-circle-check" aria-hidden="true"></i>) reforçam o tom emocional
+- **Emojis temáticos** (💒 💕 💍 🎉) reforçam o tom emocional
 - **Countdown para o casamento** cria expectativa e conexão emocional
 - **Celebração visual** (confetti) ao fazer login bem-sucedido
 
-### 4. <i class="fa-solid fa-gift" aria-hidden="true"></i> Satisfatório
+### 4. 🎁 Satisfatório
 
 - **Confirmação clara de sucesso** com modal celebratório
 - **Feedback positivo constante** (ícones de ✓, cores verdes)
@@ -111,15 +111,15 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 - **Toast notifications** confirmam ações do usuário
 - **Animações de recompensa** (bounce, confetti) reforçam satisfação
 
-### 5. <i class="fa-solid fa-masks-theater" aria-hidden="true"></i> Divertido
+### 5. 🎪 Divertido
 
 - **Animações lúdicas** como corações flutuantes
 - **Efeito de confetti** ao fazer login
 - **Elementos interativos** que respondem ao hover e click
-- **Ícone pulsante** (<i class="fa-solid fa-gem" aria-hidden="true"></i>) na área de login
+- **Ícone pulsante** (💍) na área de login
 - **Easter egg no console** com informações de teste
 
-### 6. <i class="fa-solid fa-trophy" aria-hidden="true"></i> Compensador
+### 6. 🏆 Compensador
 
 - **Recompensa visual imediata** após login bem-sucedido
 - **Mensagem personalizada** com nome do usuário
@@ -128,7 +128,7 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 
 ---
 
-## <i class="fa-solid fa-tools" aria-hidden="true"></i> Tecnologias Utilizadas
+## 🛠️ Tecnologias Utilizadas
 
 | Tecnologia | Uso |
 |------------|-----|
@@ -141,11 +141,11 @@ O projeto simula um sistema completo de autenticação para convidados de um cas
 ### 📦 Sem Dependências Externas
 
 O projeto foi desenvolvido com **vanilla JavaScript**, sem necessidade de:
-- <i class="fa-solid fa-xmark" aria-hidden="true"></i> Frameworks (React, Vue, Angular)
-- <i class="fa-solid fa-xmark" aria-hidden="true"></i> Bibliotecas (jQuery, Bootstrap)
-- <i class="fa-solid fa-xmark" aria-hidden="true"></i> Banco de dados
-- <i class="fa-solid fa-xmark" aria-hidden="true"></i> Backend/Servidor
-- <i class="fa-solid fa-xmark" aria-hidden="true"></i> Conexão com internet (após carregar fontes)
+- ❌ Frameworks (React, Vue, Angular)
+- ❌ Bibliotecas (jQuery, Bootstrap)
+- ❌ Banco de dados
+- ❌ Backend/Servidor
+- ❌ Conexão com internet (após carregar fontes)
 
 ---
 
@@ -182,30 +182,30 @@ Acesse: `http://localhost:8000`
 | `amigo@casamento.com` | `Amigo2026` | Amigo Querido |
 | `teste@teste.com` | `Teste123!` | Usuário Teste |
 
--> <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> **Dica:** Você também pode criar novos usuários clicando em "Cadastre-se"!
+> 💡 **Dica:** Você também pode criar novos usuários clicando em "Cadastre-se"!
 
 ---
 
-## <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Responsividade
+## 📱 Responsividade
 
 O sistema foi desenvolvido com design **mobile-first** e se adapta a:
 
-- <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Smartphones (320px+)
-- <i class="fa-solid fa-tablet-screen-button" aria-hidden="true"></i> Tablets (768px+)
-- <i class="fa-solid fa-laptop" aria-hidden="true"></i> Desktops (1024px+)
-- <i class="fa-solid fa-desktop" aria-hidden="true"></i> Telas grandes (1200px+)
+- 📱 Smartphones (320px+)
+- 📱 Tablets (768px+)
+- 💻 Desktops (1024px+)
+- 🖥️ Telas grandes (1200px+)
 
 ---
 
 ## ♿ Acessibilidade
 
-- <i class="fa-solid fa-check" aria-hidden="true"></i> Navegação completa por **teclado**
-- <i class="fa-solid fa-check" aria-hidden="true"></i> **Labels** associados aos inputs
-- <i class="fa-solid fa-check" aria-hidden="true"></i> **Contraste adequado** de cores
-- <i class="fa-solid fa-check" aria-hidden="true"></i> **Focus visível** em elementos interativos
-- <i class="fa-solid fa-check" aria-hidden="true"></i> **Atributos ARIA** quando necessário
-- <i class="fa-solid fa-check" aria-hidden="true"></i> Suporte a **prefers-reduced-motion**
-- <i class="fa-solid fa-check" aria-hidden="true"></i> Suporte a **prefers-contrast: high**
+- ✅ Navegação completa por **teclado**
+- ✅ **Labels** associados aos inputs
+- ✅ **Contraste adequado** de cores
+- ✅ **Focus visível** em elementos interativos
+- ✅ **Atributos ARIA** quando necessário
+- ✅ Suporte a **prefers-reduced-motion**
+- ✅ Suporte a **prefers-contrast: high**
 
 ---
 
@@ -241,7 +241,7 @@ tela login/
 
 ---
 
-## <i class="fa-solid fa-user" aria-hidden="true"></i> Autor
+## 👨‍💻 Autor
 
 Desenvolvido como projeto acadêmico para a disciplina de **Interação Humano-Computador (IHC)**.
 
@@ -255,7 +255,7 @@ Este projeto é de uso acadêmico e pode ser utilizado livremente para fins educ
 
 <div align="center">
 
-<i class="fa-solid fa-heart" aria-hidden="true"></i> **Feito com amor para Maria & João** <i class="fa-solid fa-heart" aria-hidden="true"></i>
+💒 **Feito com amor para Maria & João** 💕
 
 *"O amor é a poesia dos sentidos" - Honoré de Balzac*
 
